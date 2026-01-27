@@ -16,4 +16,4 @@ try:
 # c) Imprima o resultado
     print(f"O valor {celsius}°C é igual a {fahrenheit}°F.")
 except ValueError:
-    print(f"Verifique o valor digitado: ")
+    print(f"Verifique o valor digitado")
